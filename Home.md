@@ -10,5 +10,5 @@ Query String Parameters
 
 |Name|Required/Optional|Description|Type
 | -   | -  | -  | - |
-| `days` | Optional | Max is 7. Default is 3 | Integer
+| `days` | Optional | Max is 7. Default is 4 | Integer
 |`time`|Optional|If you include the time, then only the current hour will be returned in the response|Integer
